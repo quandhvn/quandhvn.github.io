@@ -1,0 +1,10 @@
+{
+  "tenant": "23cbcb23-efbf-4a9e-ae30-d9ae5f2f1ef4",
+  "clientId": "e42ce340-bfb5-4672-b95c-1ada544ff323",
+  "redirectUri": "https://quandhvn.github.io/ov168-dang-nhap.html",
+  "thuMuc": {
+    "shareLink": "https://dhq123-my.sharepoint.com/:f:/g/personal/quan123_dhq123_onmicrosoft_com/IgCHxMg5IuKxS5fmyb-sm2ghAXkUU_1uWtn-vsKsFLpVRWg?e=De8W5v"
+  },
+  "menu": "Menu_OneView_168.html",
+  "cho_ghi": false
+}
