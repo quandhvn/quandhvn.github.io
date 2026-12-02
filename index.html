@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>NSN OneView 1.68 (thử)</title>
+  <style>
+    :root{color-scheme:light dark;--error:#a21b1b}
+    @media(prefers-color-scheme:dark){:root{--error:#ffb4a9}}
+    body{font:16px/1.5 system-ui;margin:40px auto;padding:16px;max-width:640px;overflow-wrap:anywhere}
+    button{font:inherit;min-height:44px;padding:10px 12px}
+    button:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+    #loi{color:var(--error);white-space:pre-wrap}
+  </style>
+  <script src="/ov168-dau.js" defer></script>
+  <script src="/ov168-sw.js" defer></script>
+  <script src="/ov168-dang-nhap.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>NSN OneView 1.68 (thử)</h1>
+    <p id="trangThai" role="status">Đang chuẩn bị mở OneView…</p>
+    <p id="loi" role="alert"></p>
+    <button id="mo" type="button" hidden>Đăng nhập Microsoft 365</button>
+    <button id="lai" type="button" hidden>Thử lại</button>
+    <p id="boDem" role="status"></p>
+    <button id="xoaBoDem" type="button" hidden>Xóa bộ đệm</button>
+    <noscript>Cần bật JavaScript để mở OneView.</noscript>
+  </main>
+</body>
+</html>
